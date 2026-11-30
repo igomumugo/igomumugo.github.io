@@ -23,31 +23,6 @@
     }
   });
 
-  const tabs = [...page.querySelectorAll('#studio-gallery [role="tab"]')];
-  function selectTab(index) {
-    tabs.forEach((tab, position) => {
-      const active = position === index;
-      tab.setAttribute('aria-selected', String(active));
-      tab.tabIndex = active ? 0 : -1;
-      document.getElementById(tab.getAttribute('aria-controls')).hidden = !active;
-    });
-  }
-  tabs.forEach((tab, index) => {
-    tab.addEventListener('click', () => selectTab(index));
-    tab.addEventListener('keydown', event => {
-      const next = {
-        ArrowRight: (index + 1) % tabs.length,
-        ArrowLeft: (index + tabs.length - 1) % tabs.length,
-        Home: 0, End: tabs.length - 1
-      }[event.key];
-      if (next === undefined) return;
-      event.preventDefault();
-      selectTab(next);
-      tabs[next].focus();
-    });
-  });
-  selectTab(0);
-
   const lightbox = document.getElementById('studio-lightbox');
   let enlarged;
   function updateLightbox() {
