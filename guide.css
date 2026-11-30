@@ -1,6 +1,5 @@
 .book-hero { padding-bottom: clamp(32px, 5vw, 68px); }
 .book-hero h1 { font-size: clamp(40px, 5.5vw, 76px); }
-.book-hero .book-pdf { display: inline-block; margin: 21px 0 0 18px; vertical-align: middle; }
 .book-layout { display: grid; grid-template-columns: minmax(175px, .36fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 64px); padding-block: clamp(30px, 5vw, 64px); }
 .book-contents { position: sticky; top: 16px; align-self: start; max-height: calc(100vh - 32px); overflow: auto; padding: 4px; }
 .book-contents h2 { font-size: 19px; margin: 0 0 14px; }
@@ -40,7 +39,6 @@
 }
 @media (max-width: 520px) {
   .book-pair { grid-template-columns: minmax(0, 1fr); gap: 0; }
-  .book-hero .book-pdf { display: block; margin-inline: 0; }
 }
 @media print {
   .book-contents, .book-search, .book-hero a, .book-links, dialog { display: none; }
