@@ -230,7 +230,7 @@
   "guide.193": "Découvrez volets, étagère temporaire, Taildrop, cloud, thèmes et couleurs en images.",
   "guide.194": "Navigation principale",
   "guide.195": "Sommaire du guide",
-  "guide.196": "Dossiers photo et documents côte à côte dans FileDesk",
+  "guide.196": "FileDesk avec des photos, des téléchargements et des dossiers de projet ouverts dans quatre volets",
   "guide.197": "Quatre dossiers dans une disposition à quatre volets",
   "guide.198": "Étagère avec images, documents et commandes Coller, Enregistrer, Vider",
   "guide.199": "Image sélectionnée dans le volet d’aperçu droit",
@@ -1827,5 +1827,8 @@
   "book.theme-image-03": "Aurore de▁minuit",
   "book.theme-image-04": "Minuit Aurora Soie",
   "book.workspaceDark": "▁Espace de travail à 4 pans en mode▁sombre",
-  "book.workspaceLight": "▁Espace de travail à 4▁panneaux en mode▁lumière"
+  "book.workspaceLight": "▁Espace de travail à 4▁panneaux en mode▁lumière",
+  "studioHome.deviceUSB": "Importer par câble USB des photos, des vidéos, de la musique et des fichiers partagés depuis un iPhone ou un iPad",
+  "studioHome.deviceWiFi": "Importer en Wi-Fi des photos, des vidéos, de la musique et des fichiers partagés depuis un iPhone ou un iPad",
+  "studioHome.photoNotes": "Notes photo · Extraire le texte des photos et le conserver dans une note"
 }

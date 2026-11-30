@@ -230,7 +230,7 @@
   "guide.193": "Bereiche, Regal, Taildrop, Cloud, Designs und Farben mit echten Bildschirmfotos lernen.",
   "guide.194": "Hauptnavigation",
   "guide.195": "Inhaltsverzeichnis",
-  "guide.196": "Foto- und Dokumentordner nebeneinander in FileDesk",
+  "guide.196": "FileDesk mit Fotos, Downloads und Projektordnern in vier Bereichen",
   "guide.197": "Vier Ordner in vier Bereichen",
   "guide.198": "Regal mit Bildern, Dokumenten und Einsetzen/Speichern/Leeren",
   "guide.199": "Ausgewähltes Bild in rechter Vorschau",
@@ -1827,5 +1827,8 @@
   "book.theme-image-03": "Midnight Aurora",
   "book.theme-image-04": "Midnight Aurora Sile",
   "book.workspaceDark": "4-Panel-Arbeitsbereich im Dunkelmodus",
-  "book.workspaceLight": "4-Panel-Arbeitsbereich im Lichtmodus"
+  "book.workspaceLight": "4-Panel-Arbeitsbereich im Lichtmodus",
+  "studioHome.deviceUSB": "Fotos, Videos, Musik und freigegebene Dateien vom iPhone oder iPad per USB-Kabel importieren",
+  "studioHome.deviceWiFi": "Fotos, Videos, Musik und freigegebene Dateien vom iPhone oder iPad per WLAN importieren",
+  "studioHome.photoNotes": "Fotonotizen · Text aus Fotos erkennen und als Notiz speichern"
 }

@@ -230,7 +230,7 @@
   "guide.193": "分割パネル、一時保管棚、Taildrop、クラウド、テーマ・フォルダの色を画面で説明します。",
   "guide.194": "メインメニュー",
   "guide.195": "使い方の目次",
-  "guide.196": "写真と文書フォルダを並べたFileDesk",
+  "guide.196": "写真、ダウンロード、作業フォルダを4つのペインで開いたFileDesk",
   "guide.197": "4フォルダを開いた4分割レイアウト",
   "guide.198": "画像・文書とペースト・保存・消去ボタンがある一時保管棚",
   "guide.199": "選択した画像を右のプレビューで表示",
@@ -1827,5 +1827,8 @@
   "book.theme-image-03": "ミッドナイト・オーロラ",
   "book.theme-image-04": "ミッドナイトオーロラシルク",
   "book.workspaceDark": "ダークモードの4つの空間",
-  "book.workspaceLight": "光モードの4面ワークスペース"
+  "book.workspaceLight": "光モードの4面ワークスペース",
+  "studioHome.deviceUSB": "iPhone・iPadから写真、動画、音楽、共有ファイルをUSBケーブルで取り込む",
+  "studioHome.deviceWiFi": "iPhone・iPadから写真、動画、音楽、共有ファイルをWi-Fiで取り込む",
+  "studioHome.photoNotes": "写真メモ · 写真から文字を抽出してメモに保存"
 }
