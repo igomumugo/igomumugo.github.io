@@ -57,6 +57,9 @@
 .studio-lightbox::backdrop { background: #081627ce; }
 .studio-lightbox img { display: block; max-width: 100%; max-height: 76vh; margin: auto; object-fit: contain; }
 .studio-lightbox button { display: block; margin: 10px 0 0 auto; border: 0; padding: 6px 12px; color: var(--blue); background: transparent; font: inherit; font-weight: 650; }
+.workspace-lightbox { max-width: calc(100vw - 24px); max-height: calc(100dvh - 24px); padding: 0; }
+.workspace-lightbox img { max-width: calc(100vw - 24px); max-height: calc(100dvh - 68px); cursor: zoom-out; }
+.workspace-lightbox button { min-height: 44px; margin: 0 0 0 auto; }
 .studio-comparison { background: var(--dark); color: #f6faff; }
 .studio-showcase + .studio-comparison { padding-top: clamp(28px,3.5vw,54px); }
 .studio-comparison h2 { color: #fff; }

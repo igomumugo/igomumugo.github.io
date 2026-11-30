@@ -38,12 +38,12 @@
   }
 
   const lightbox = document.getElementById('studio-lightbox');
+  const lightboxImage = lightbox.querySelector('img');
   let enlarged;
   function updateLightbox() {
     if (!enlarged) return;
-    const image = lightbox.querySelector('img');
-    image.src = enlarged.src;
-    image.alt = enlarged.alt;
+    lightboxImage.src = enlarged.src;
+    lightboxImage.alt = enlarged.alt;
   }
   page.querySelectorAll('.studio-enlarge').forEach(link => {
     link.addEventListener('click', event => {
@@ -55,7 +55,11 @@
     });
   });
   lightbox.querySelector('button').addEventListener('click', () => lightbox.close());
-  lightbox.addEventListener('click', event => { if (event.target === lightbox) lightbox.close(); });
+  lightbox.addEventListener('click', event => {
+    if (event.target === lightbox || (event.target === lightboxImage && lightbox.classList.contains('workspace-lightbox'))) {
+      lightbox.close();
+    }
+  });
   lightbox.addEventListener('close', () => { enlarged = null; });
   document.addEventListener('filedesk:language', updateLightbox);
   page.classList.add('interactive');
