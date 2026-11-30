@@ -340,7 +340,7 @@
   "release.version": "目前公開一般版 · 1.27（組建 48）",
   "release.intro": "目前公開一般版 · 1.27（組建 48）",
   "release.setup": "Chrome 附件連接為選用功能。在「檔案 → 連接 Chrome 附件儲存…」中設定 Gmail/Outlook 擴充功能即可。一般檔案管理無須設定。",
-  "release.build": "提供 Apple Silicon、Intel 標準版 DMG 及 SHA-256 總和檢查碼。此版本使用 ad hoc 簽署，尚未通過 Apple 公證。Intel 硬體執行仍需另外驗證。",
+  "release.build": "提供 Apple Silicon、Intel 標準版 DMG 及 SHA-256 總和檢查碼。兩個安裝檔案均使用 Developer ID 簽署，並已通過 Apple 公證。Intel 硬體執行仍需另外驗證。",
   "release.future": "影像、PDF、音訊及影片編輯轉換、OCR、進階壓縮、限時網際網路分享和其他終端機應用程式選擇均為 Pro 專屬。Pro 即將推出，不包含在此一般版安裝檔案中。",
   "new.1.title": "瀏覽時保留操作位置",
   "new.1.body": "連動瀏覽兩個面板，固定和還原分頁。在空白鍵預覽中按 ⌘⌫ 刪除檔案後，會繼續預覽下一個檔案；刪除最後一項時移至上一項。",
