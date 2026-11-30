@@ -1,6 +1,6 @@
 (() => {
   'use strict';
-  const supported = ['ko', 'en', 'ja', 'de', 'fr', 'zh-Hans', 'zh-Hant'];
+  const supported = ['ko', 'en', 'ja', 'de', 'fr', 'es', 'zh-Hans', 'zh-Hant'];
   const storageKey = 'filedesk.site.language';
   const version = new URL(document.currentScript.src).searchParams.get('v') || '1';
   const select = document.getElementById('site-language');
@@ -64,10 +64,18 @@
       });
       document.querySelectorAll('img[data-local-shot]').forEach(image => {
         const [series, file] = image.dataset.localShot.split('/');
-        const src = `assets/screenshots/${series}/${locale}/${file}?v=${encodeURIComponent(version)}`;
+        const screenshotLanguage = locale === 'es' ? 'en' : locale;
+        const src = `assets/screenshots/${series}/${screenshotLanguage}/${file}?v=${encodeURIComponent(version)}`;
         image.setAttribute('src', src);
         const link = image.closest('a[href^="assets/screenshots/"]');
         if (link) link.setAttribute('href', src);
+      });
+      document.querySelectorAll('img[data-manual-shot]').forEach(image => {
+        const directory = locale === 'ko' ? '' : locale + '/';
+        const src = `assets/manual/${directory}${image.dataset.manualShot}?v=${encodeURIComponent(version)}`;
+        image.src = src;
+        const link = image.closest('a[data-image]');
+        if (link) link.href = src;
       });
       select.value = locale;
       if (persist) {
