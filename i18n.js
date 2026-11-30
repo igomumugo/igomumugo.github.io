@@ -64,7 +64,7 @@
       });
       document.querySelectorAll('img[data-local-shot]').forEach(image => {
         const [series, file] = image.dataset.localShot.split('/');
-        const screenshotLanguage = locale === 'es' ? 'en' : locale;
+        const screenshotLanguage = locale === 'es' && !image.hasAttribute('data-spanish-shot') ? 'en' : locale;
         const src = `assets/screenshots/${series}/${screenshotLanguage}/${file}?v=${encodeURIComponent(version)}`;
         image.setAttribute('src', src);
         const link = image.closest('a[href^="assets/screenshots/"]');

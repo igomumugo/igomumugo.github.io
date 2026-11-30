@@ -230,7 +230,7 @@
   "guide.193": "通过实际画面介绍分栏、临时收纳架、Taildrop、云连接与自定义颜色。",
   "guide.194": "主导航",
   "guide.195": "指南目录",
-  "guide.196": "照片与文档文件夹并排显示的FileDesk",
+  "guide.196": "在四个窗格中打开照片、下载和项目文件夹的 FileDesk 界面",
   "guide.197": "四个文件夹的四分栏布局",
   "guide.198": "图片文档收纳架及粘贴、保存、清空按钮",
   "guide.199": "右侧预览中的所选图片",
@@ -1827,5 +1827,8 @@
   "book.theme-image-03": "午夜极光线",
   "book.theme-image-04": "午夜奥罗拉丝绸",
   "book.workspaceDark": "暗模式下4层工作空间",
-  "book.workspaceLight": "4 平面工作空间( 光模式)"
+  "book.workspaceLight": "4 平面工作空间( 光模式)",
+  "studioHome.deviceUSB": "通过 USB 连接线从 iPhone 或 iPad 导入照片、视频、音乐和共享文件",
+  "studioHome.deviceWiFi": "通过 Wi-Fi 从 iPhone 或 iPad 导入照片、视频、音乐和共享文件",
+  "studioHome.photoNotes": "照片笔记 · 提取照片中的文字并保存为笔记"
 }

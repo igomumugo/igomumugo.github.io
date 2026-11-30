@@ -249,7 +249,7 @@
   "guide.193": "Learn split panes, the temporary shelf, Taildrop, cloud connections, custom themes and folder colors with screenshots.",
   "guide.194": "Main navigation",
   "guide.195": "Guide contents",
-  "guide.196": "FileDesk with photo and document folders side by side",
+  "guide.196": "FileDesk with photos, downloads, and project folders open in four panes",
   "guide.197": "Four folders open in a four-pane layout",
   "guide.198": "Temporary shelf with images, documents and Paste, Save and Clear controls",
   "guide.199": "Selected image displayed in the right preview pane",
@@ -1827,5 +1827,8 @@
   "book.theme-image-03": "Midnight aurora",
   "book.theme-image-04": "Midnight Aurora Silk",
   "book.workspaceDark": "4-pane workspace in dark mode",
-  "book.workspaceLight": "4-pane workspace in light mode"
+  "book.workspaceLight": "4-pane workspace in light mode",
+  "studioHome.deviceUSB": "Import photos, videos, music, and shared app files from iPhone and iPad via a USB cable",
+  "studioHome.deviceWiFi": "Import photos, videos, music, and shared app files from iPhone and iPad over Wi-Fi",
+  "studioHome.photoNotes": "Photo Notes · Extract text from photos and save it as a note"
 }

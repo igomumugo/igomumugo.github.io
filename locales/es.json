@@ -13,7 +13,7 @@
   "index.012": "Guía ilustrada",
   "index.013": "01 / BROWSE",
   "index.014": "Mantenga las carpetas juntas",
-  "index.015": "Utilice las tablas y pestañas divididas para trabajar con carpetas lado a lado.",
+  "index.015": "Abre carpetas en varios paneles y usa pestañas para pasar de una ubicación a otra.",
   "index.016": "02 / PREVISTA",
   "index.017": "Mira antes de que abras",
   "index.018": "Encontrar el archivo adecuado con miniaturas y previsualizaciones.",
@@ -249,7 +249,7 @@
   "guide.193": "Aprende las sartenes divididas, la estantería temporal, Taildrop, conexiones de nube, temas personalizados y colores de carpeta con capturas de pantalla.",
   "guide.194": "Navegación principal",
   "guide.195": "Contenido de la guía",
-  "guide.196": "FileDesk con carpetas de foto y documentos lado a lado",
+  "guide.196": "FileDesk con fotos, descargas y carpetas de proyectos abiertas en cuatro paneles",
   "guide.197": "Cuatro carpetas se abren en un diseño de cuatro patas",
   "guide.198": "Estante temporal con imágenes, documentos y pruebas, Guardar y Limpiar controles",
   "guide.199": "Imagen seleccionada mostrada en el panel de previsualización derecho",
@@ -1411,7 +1411,7 @@
   "studioHome.lead": "Abrir carpetas lado a lado y organizar sus archivos. Con Pro, capturar y editar su pantalla, hacer collages de fotos, y convertir archivos en la misma ventana.",
   "studioHome.compare": "Comparar Standard y Pro",
   "studioHome.work": "Trabajando con FileDesk",
-  "studioHome.split": "Dividir las cacerolas",
+  "studioHome.split": "Paneles divididos",
   "studioHome.preview": "Previsualizar",
   "studioHome.collage": "Collage · Pro",
   "studioHome.collageBody": "Arregle varias fotos, agregue formas y texto, y guárdalas como un collage.",
@@ -1827,5 +1827,8 @@
   "book.theme-image-03": "medianoche aurora",
   "book.theme-image-04": "Midnight Aurora Silk",
   "book.workspaceDark": "Ventana con cuatro paneles en modo oscuro",
-  "book.workspaceLight": "Ventana con cuatro paneles en modo claro"
+  "book.workspaceLight": "Ventana con cuatro paneles en modo claro",
+  "studioHome.deviceUSB": "Importar por cable USB fotos, vídeos, música y archivos compartidos desde un iPhone o iPad",
+  "studioHome.deviceWiFi": "Importar por Wi-Fi fotos, vídeos, música y archivos compartidos desde un iPhone o iPad",
+  "studioHome.photoNotes": "Notas de fotos · Extraer el texto de las fotos y guardarlo como nota"
 }

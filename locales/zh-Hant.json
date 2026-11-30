@@ -230,7 +230,7 @@
   "guide.193": "通過實際畫面介紹分欄、臨時收納架、Taildrop、雲連接與自定義顏色。",
   "guide.194": "主要導覽",
   "guide.195": "指南目錄",
-  "guide.196": "照片與文檔資料夾並排顯示的FileDesk",
+  "guide.196": "在四個窗格中開啟照片、下載與專案資料夾的 FileDesk 介面",
   "guide.197": "四個資料夾的四分欄佈局",
   "guide.198": "圖片文檔收納架及貼上、保存、清空按鈕",
   "guide.199": "右側預覽中的所選圖片",
@@ -1827,5 +1827,8 @@
   "book.theme-image-03": "午夜极光",
   "book.theme-image-04": "午夜奧羅拉絲绸",
   "book.workspaceDark": "暗模式下的 4 個工作區",
-  "book.workspaceLight": "光模式下的 4 個工作區"
+  "book.workspaceLight": "光模式下的 4 個工作區",
+  "studioHome.deviceUSB": "透過 USB 傳輸線從 iPhone 或 iPad 匯入照片、影片、音樂與共享檔案",
+  "studioHome.deviceWiFi": "透過 Wi-Fi 從 iPhone 或 iPad 匯入照片、影片、音樂與共享檔案",
+  "studioHome.photoNotes": "照片筆記 · 擷取照片中的文字並儲存為筆記"
 }
