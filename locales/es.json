@@ -1830,5 +1830,9 @@
   "book.workspaceLight": "Ventana con cuatro paneles en modo claro",
   "studioHome.deviceUSB": "Importar por cable USB fotos, vídeos, música y archivos compartidos desde un iPhone o iPad",
   "studioHome.deviceWiFi": "Importar por Wi-Fi fotos, vídeos, música y archivos compartidos desde un iPhone o iPad",
-  "studioHome.photoNotes": "Notas de fotos · Extraer el texto de las fotos y guardarlo como nota"
+  "studioHome.photoNotes": "Notas de fotos · Extraer el texto de las fotos y guardarlo como nota",
+  "studioHome.appearance": "Aspecto del espacio de trabajo",
+  "studioHome.darkMode": "Modo oscuro",
+  "studioHome.lightMode": "Modo claro",
+  "studioHome.lightWorkspaceAlt": "FileDesk en modo claro con fotos y archivos de ejemplo en cuatro paneles y en la bandeja"
 }

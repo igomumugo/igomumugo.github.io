@@ -1830,5 +1830,9 @@
   "book.theme-image-04": "한밤의 오로라 실크",
   "studioHome.deviceUSB": "iPhone·iPad USB 케이블 연결로 사진·동영상·음악·공유 파일 가져오기",
   "studioHome.deviceWiFi": "iPhone·iPad Wi-Fi 연결로 사진·동영상·음악·공유 파일 가져오기",
-  "studioHome.photoNotes": "사진 메모 · 사진 속 텍스트를 추출해 메모로 저장"
+  "studioHome.photoNotes": "사진 메모 · 사진 속 텍스트를 추출해 메모로 저장",
+  "studioHome.appearance": "작업 화면 모드",
+  "studioHome.darkMode": "다크 모드",
+  "studioHome.lightMode": "라이트 모드",
+  "studioHome.lightWorkspaceAlt": "가상 사진과 파일이 담긴 라이트 모드의 FileDesk 분할 창과 임시보관함"
 }
