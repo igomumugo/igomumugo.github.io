@@ -18,7 +18,7 @@
   revealBookmark();
   const films = {
     'pro-introduction': {
-      key: 'pro.introFilm', language: 'English', duration: '1:12',
+      key: 'pro.introFilm', language: 'English', duration: '2:29',
       src: proVideo.querySelector('source').src, poster: proVideo.poster
     },
     'quick-tour': { key: 'video.quick', language: '한국어', duration: '0:28' },
