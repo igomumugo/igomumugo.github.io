@@ -103,6 +103,7 @@
 .studio-download .download-grid { display: block; margin: 0; }
 .studio-download .download-card { padding: 0; background: transparent; border: 0; }
 .studio-download .download-card .button { margin: 0; }
+.studio-download .download-signing { margin: 8px 0 0; font-size: .8125rem; }
 .studio-download .download-card :is(h3,.download-chip,p) { display: none; }
 .studio-download .release-version { margin: 14px 0; font-weight: 680; }
 .download-select { border: 1px solid #9fb6cc; display: inline-flex; gap: 3px; padding: 3px; margin: 0 0 12px; border-radius: 9px; }
