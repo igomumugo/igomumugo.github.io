@@ -340,7 +340,7 @@
   "release.version": "Edición pública actual · 1.27 (compilación 48)",
   "release.intro": "Edición pública actual · 1.27 (construido 48)",
   "release.setup": "La integración de archivos adjuntos de Chrome es opcional. Configurar la extensión de accesorio de Gmail/Outlook desde el archivo → Conectar Chrome Ahorro de acceso....",
-  "release.build": "Las sumas de comprobación de la edición estándar de DMG y SHA-256 están disponibles para Apple Silicon e Intel. Esta versión está firmada ad hoc y no se notariza Apple. La ejecución en hardware Intel todavía requiere validación separada.",
+  "release.build": "Las sumas de comprobación de la edición estándar de DMG y SHA-256 están disponibles para Apple Silicon e Intel. Ambos instaladores están firmados con Developer ID y notarizados por Apple. La ejecución en hardware Intel todavía requiere validación separada.",
   "release.future": "Imagen, PDF, edición/conversión de audio y vídeo, OCR, archivos avanzados, intercambio de Internet con tiempo y selección de terminales personalizados son exclusivos de Pro. Pro viene pronto y no está incluido en este instalador estándar.",
   "new.1.title": "Mantenga su lugar mientras navega",
   "new.1.body": "Enlace ambos paneles para la navegación, y pin o las pestañas de restauración. Eliminar un archivo con ⌘ ⁇  durante la vista previa del espacio para continuar con el siguiente archivo, o el archivo anterior al borrar el último artículo.",

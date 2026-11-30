@@ -340,7 +340,7 @@
   "release.version": "Version standard publique actuelle · 1.27 (build 48)",
   "release.intro": "Version standard publique actuelle · 1.27 (build 48)",
   "release.setup": "L’intégration des pièces jointes Chrome est facultative. Configurez l’extension Gmail/Outlook via Fichier → Connecter l’enregistrement des pièces jointes Chrome…. Elle n’est pas requise pour gérer les fichiers ordinaires.",
-  "release.build": "Les DMG standard et sommes SHA-256 sont disponibles pour Apple Silicon et Intel. Cette version utilise une signature ad hoc et n’est pas notariée par Apple. L’exécution sur matériel Intel nécessite encore une validation distincte.",
+  "release.build": "Les DMG standard et sommes SHA-256 sont disponibles pour Apple Silicon et Intel. Les deux programmes d’installation sont signés avec Developer ID et notariés par Apple. L’exécution sur matériel Intel nécessite encore une validation distincte.",
   "release.future": "L’édition et la conversion d’images, PDF, audio et vidéo, l’OCR, les archives avancées, le partage Internet temporaire et le choix d’un autre terminal sont réservés à Pro. Pro sera disponible prochainement et n’est pas inclus dans cet installateur standard.",
   "new.1.title": "Garder sa place pendant la navigation",
   "new.1.body": "Liez la navigation des deux panneaux, épinglez et restaurez les onglets. Supprimer avec ⌘⌫ pendant l’aperçu Espace passe au fichier suivant, ou au précédent en fin de liste.",

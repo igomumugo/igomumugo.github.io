@@ -340,7 +340,7 @@
   "release.version": "現在の公開通常版 · 1.27（ビルド48）",
   "release.intro": "現在の公開通常版 · 1.27（ビルド48）",
   "release.setup": "Chrome添付ファイル連携は任意です。「ファイル → Chrome添付ファイル保存連携…」でGmail・Outlook用拡張機能を設定します。通常のファイル管理には不要です。",
-  "release.build": "Apple Silicon・Intel向け通常版DMGとSHA-256チェックサムを提供します。この配布版はad hoc署名で、Appleの公証は受けていません。Intel実機での動作検証は別途必要です。",
+  "release.build": "Apple Silicon・Intel向け通常版DMGとSHA-256チェックサムを提供します。両方のインストーラはDeveloper IDで署名され、Appleの公証を取得済みです。Intel実機での動作検証は別途必要です。",
   "release.future": "画像・PDF・音声・動画の編集と変換、OCR、高度な圧縮、時間制限付きインターネット共有、別のターミナル選択はPro専用です。Proは公開予定で、この通常版には含まれません。",
   "new.1.title": "操作位置を保ってファイルを閲覧",
   "new.1.body": "左右ペインを連動して閲覧し、タブを固定・復元できます。スペースのプレビュー中に⌘⌫で削除すると次のファイルへ、末尾なら前のファイルへ移動します。",

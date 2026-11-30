@@ -340,7 +340,7 @@
   "release.version": "当前公开普通版 · 1.27（构建 48）",
   "release.intro": "当前公开普通版 · 1.27（构建 48）",
   "release.setup": "Chrome 附件连接是可选功能。在“文件 → 连接 Chrome 附件保存…”中设置 Gmail/Outlook 扩展即可。普通文件管理无需设置。",
-  "release.build": "提供 Apple Silicon 和 Intel 标准版 DMG 及 SHA-256 校验和。此版本使用 ad hoc 签名，尚未通过 Apple 公证。Intel 硬件运行仍需单独验证。",
+  "release.build": "提供 Apple Silicon 和 Intel 标准版 DMG 及 SHA-256 校验和。两个安装文件均使用 Developer ID 签名，并已通过 Apple 公证。Intel 硬件运行仍需单独验证。",
   "release.future": "图像、PDF、音频及视频编辑转换、OCR、高级压缩、限时互联网共享和其他终端应用选择均为 Pro 专属。Pro 即将推出，不包含在此普通版安装文件中。",
   "new.1.title": "浏览时保持操作位置",
   "new.1.body": "联动浏览两个面板，固定和恢复标签页。在空格预览中按 ⌘⌫ 删除文件后，会继续预览下一个文件；删除最后一项时转到上一项。",

@@ -340,7 +340,7 @@
   "release.version": "현재 공개 일반판 · 1.27 (빌드 48)",
   "release.intro": "현재 공개 일반판 · 1.27 (빌드 48)",
   "release.setup": "Chrome 첨부파일 연결은 선택 기능입니다. 파일 → Chrome 첨부파일 저장 연결…에서 Gmail·Outlook 첨부파일 저장용 확장을 설정하세요. 일반 파일 관리에는 필요하지 않습니다.",
-  "release.build": "Apple Silicon·Intel 일반판 DMG와 SHA-256 체크섬을 제공합니다. 이 배포본은 ad hoc 서명이며 Apple 공증을 받지 않았습니다. Intel 하드웨어에서의 실행 검증은 별도 필요합니다.",
+  "release.build": "Apple Silicon·Intel 일반판 DMG와 SHA-256 체크섬을 제공합니다. 두 설치 파일 모두 Developer ID로 서명했고 Apple 공증을 완료했습니다. Intel 하드웨어에서의 실행 검증은 별도 필요합니다.",
   "release.future": "이미지·PDF·오디오·영상 편집·변환, OCR, 고급 압축, 시간 제한 인터넷 공유와 다른 터미널 앱 선택은 Pro 전용입니다. Pro는 출시 예정이며 이 일반판 설치 파일에 포함되지 않습니다.",
   "new.1.title": "탐색과 선택의 흐름 유지",
   "new.1.body": "두 창을 연동해 탐색하고 탭을 고정·복원합니다. 스페이스 미리보기에서 ⌘⌫로 삭제하면 다음 파일로 이어지며, 마지막 파일은 이전 파일로 이동합니다.",

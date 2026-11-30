@@ -340,7 +340,7 @@
   "release.version": "Current public standard edition · 1.27 (build 48)",
   "release.intro": "Current public standard edition · 1.27 (build 48)",
   "release.setup": "Chrome attachment integration is optional. Set up the Gmail/Outlook attachment extension from File → Connect Chrome Attachment Saving…. Regular file management does not require it.",
-  "release.build": "Standard edition DMGs and SHA-256 checksums are available for Apple Silicon and Intel. This release is ad hoc signed and is not Apple notarized. Execution on Intel hardware still requires separate validation.",
+  "release.build": "Standard edition DMGs and SHA-256 checksums are available for Apple Silicon and Intel. Both installers are signed with Developer ID and notarized by Apple. Execution on Intel hardware still requires separate validation.",
   "release.future": "Image, PDF, audio and video editing/conversion, OCR, advanced archives, timed internet sharing and custom terminal selection are exclusive to Pro. Pro is coming soon and is not included in this standard installer.",
   "new.1.title": "Keep your place as you browse",
   "new.1.body": "Link both panes for browsing, and pin or restore tabs. Delete a file with ⌘⌫ during Space preview to continue with the next file, or the previous file when deleting the last item.",

@@ -340,7 +340,7 @@
   "release.version": "Aktuelle öffentliche Standardversion · 1.27 (Build 48)",
   "release.intro": "Aktuelle öffentliche Standardversion · 1.27 (Build 48)",
   "release.setup": "Die Chrome-Anhangintegration ist optional. Richten Sie die Gmail-/Outlook-Erweiterung über Datei → Chrome-Anhangspeicherung verbinden… ein. Für die normale Dateiverwaltung ist sie nicht erforderlich.",
-  "release.build": "DMGs der Standardversion und SHA-256-Prüfsummen stehen für Apple Silicon und Intel bereit. Diese Ausgabe ist ad hoc signiert und nicht von Apple notarisiert. Die Ausführung auf Intel-Hardware muss separat geprüft werden.",
+  "release.build": "DMGs der Standardversion und SHA-256-Prüfsummen stehen für Apple Silicon und Intel bereit. Beide Installationsdateien sind mit Developer ID signiert und von Apple notarisiert. Die Ausführung auf Intel-Hardware muss separat geprüft werden.",
   "release.future": "Bild-, PDF-, Audio- und Videobearbeitung/-konvertierung, OCR, erweiterte Archive, zeitlich begrenzte Internetfreigaben und die Wahl anderer Terminal-Apps sind Pro vorbehalten. Pro erscheint demnächst und ist nicht in diesem Standard-Installer enthalten.",
   "new.1.title": "Beim Navigieren die Position behalten",
   "new.1.body": "Navigieren Sie in gekoppelten Bereichen und heften Sie Tabs an oder stellen Sie sie wieder her. Beim Löschen mit ⌘⌫ in der Leertasten-Vorschau folgt die nächste Datei; am Listenende die vorherige.",
