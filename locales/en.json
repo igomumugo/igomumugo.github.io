@@ -1830,5 +1830,9 @@
   "book.workspaceLight": "4-pane workspace in light mode",
   "studioHome.deviceUSB": "Import photos, videos, music, and shared app files from iPhone and iPad via a USB cable",
   "studioHome.deviceWiFi": "Import photos, videos, music, and shared app files from iPhone and iPad over Wi-Fi",
-  "studioHome.photoNotes": "Photo Notes · Extract text from photos and save it as a note"
+  "studioHome.photoNotes": "Photo Notes · Extract text from photos and save it as a note",
+  "studioHome.appearance": "Workspace appearance",
+  "studioHome.darkMode": "Dark mode",
+  "studioHome.lightMode": "Light mode",
+  "studioHome.lightWorkspaceAlt": "FileDesk in light mode with sample photos and files in four panes and the shelf"
 }

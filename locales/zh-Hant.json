@@ -1830,5 +1830,9 @@
   "book.workspaceLight": "光模式下的 4 個工作區",
   "studioHome.deviceUSB": "透過 USB 傳輸線從 iPhone 或 iPad 匯入照片、影片、音樂與共享檔案",
   "studioHome.deviceWiFi": "透過 Wi-Fi 從 iPhone 或 iPad 匯入照片、影片、音樂與共享檔案",
-  "studioHome.photoNotes": "照片筆記 · 擷取照片中的文字並儲存為筆記"
+  "studioHome.photoNotes": "照片筆記 · 擷取照片中的文字並儲存為筆記",
+  "studioHome.appearance": "工作畫面外觀",
+  "studioHome.darkMode": "深色模式",
+  "studioHome.lightMode": "淺色模式",
+  "studioHome.lightWorkspaceAlt": "在四個分割窗格和暫存區顯示範例照片與檔案的淺色 FileDesk 畫面"
 }

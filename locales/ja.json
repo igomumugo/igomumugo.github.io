@@ -1830,5 +1830,9 @@
   "book.workspaceLight": "光モードの4面ワークスペース",
   "studioHome.deviceUSB": "iPhone・iPadから写真、動画、音楽、共有ファイルをUSBケーブルで取り込む",
   "studioHome.deviceWiFi": "iPhone・iPadから写真、動画、音楽、共有ファイルをWi-Fiで取り込む",
-  "studioHome.photoNotes": "写真メモ · 写真から文字を抽出してメモに保存"
+  "studioHome.photoNotes": "写真メモ · 写真から文字を抽出してメモに保存",
+  "studioHome.appearance": "作業画面の外観",
+  "studioHome.darkMode": "ダークモード",
+  "studioHome.lightMode": "ライトモード",
+  "studioHome.lightWorkspaceAlt": "サンプルの写真とファイルを表示したライトモードのFileDeskの分割ペインとシェルフ"
 }

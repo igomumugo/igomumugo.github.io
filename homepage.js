@@ -23,6 +23,20 @@
     }
   });
 
+  const appearance = document.querySelector('.studio-appearance');
+  if (appearance) {
+    const screenshots = document.querySelectorAll('#studio-gallery [data-workspace-theme]');
+    const updateAppearance = () => {
+      const selected = appearance.querySelector('input:checked').value;
+      screenshots.forEach(screenshot => {
+        screenshot.hidden = screenshot.dataset.workspaceTheme !== selected;
+      });
+    };
+    appearance.addEventListener('change', updateAppearance);
+    updateAppearance();
+    appearance.hidden = false;
+  }
+
   const lightbox = document.getElementById('studio-lightbox');
   let enlarged;
   function updateLightbox() {

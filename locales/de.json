@@ -1830,5 +1830,9 @@
   "book.workspaceLight": "4-Panel-Arbeitsbereich im Lichtmodus",
   "studioHome.deviceUSB": "Fotos, Videos, Musik und freigegebene Dateien vom iPhone oder iPad per USB-Kabel importieren",
   "studioHome.deviceWiFi": "Fotos, Videos, Musik und freigegebene Dateien vom iPhone oder iPad per WLAN importieren",
-  "studioHome.photoNotes": "Fotonotizen · Text aus Fotos erkennen und als Notiz speichern"
+  "studioHome.photoNotes": "Fotonotizen · Text aus Fotos erkennen und als Notiz speichern",
+  "studioHome.appearance": "Erscheinungsbild des Arbeitsbereichs",
+  "studioHome.darkMode": "Dunkelmodus",
+  "studioHome.lightMode": "Hellmodus",
+  "studioHome.lightWorkspaceAlt": "FileDesk im Hellmodus mit Beispieldateien in vier Bereichen und in der Ablage"
 }
