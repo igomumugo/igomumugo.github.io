@@ -66,6 +66,10 @@
 .compare-layout { display: grid; grid-template-columns: minmax(230px,.78fr) minmax(0,1.6fr); align-items: start; gap: clamp(25px,4.5vw,80px); }
 .compare-intro p { color: #d3e2f1; max-width: 46ch; margin: 17px 0; }
 .compare-intro .pro-status { color: #abcdf6; font-weight: 620; font-size: 15px; }
+.pro-intel { margin-top: 24px; padding: 14px 16px; border: 1px solid #45596c; border-radius: 10px; }
+.pro-intel h3 { margin: 0 0 8px; color: #f6faff; font-size: 16px; }
+.pro-intel ul { margin: 0; padding-inline-start: 20px; color: #d3e2f1; font-size: 14px; line-height: 1.55; }
+.pro-intel li + li { margin-top: 6px; }
 .compare-legend { display: flex; gap: 16px; margin-top: 16px; font-size: 14px; color: #c6d9eb; }
 .compare-intro .studio-link { color: #d8eaff; }
 .edition-table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 15px; line-height: 1.43; }
@@ -147,3 +151,8 @@
 .studio-history .manual-preview img, .studio-history .studio-shot img { display: block; width: auto; height: auto; max-width: 100%; max-height: min(42vh, 310px); object-fit: contain; }
 .studio-history .manual-preview { width: fit-content; max-width: 100%; }
 .studio-history .pro-intro-video { max-width: 740px; margin-inline: 0; }
+.studio-history .pro-chapter-label { margin: 40px 0 0; padding-top: 24px; border-top: 1px solid var(--line, #d9dee5); }
+.studio-history .pro-chapter-label + .pro-chapter .pro-chapter-heading { margin-top: 12px; }
+.compare-layout > .pro-intel { grid-column: 1 / -1; margin-top: 8px; }
+.compare-layout > .pro-intel ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 6px 28px; }
+.compare-layout > .pro-intel li + li { margin-top: 0; }

@@ -270,3 +270,4 @@ html { scroll-padding-top:84px; }
   :where(body:not(.home)) footer { gap:10px; display:flex; }
   html { scroll-padding-top:12px; }
 }
+.feature-card .feature-subtitle { margin:22px 0 10px; padding-top:18px; border-top:1px solid var(--line); font-size:17px; line-height:1.35; }
