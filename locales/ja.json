@@ -1920,5 +1920,13 @@
   "proTool.workspace.icon-spacing": "アイコンの間隔",
   "proTool.workspace.app-font": "アプリのフォント",
   "proTool.workspace.terminal-colors": "内蔵ターミナルの配色",
-  "proTool.image-edit.capture-markup": "キャプチャ編集ツールで装飾"
+  "proTool.image-edit.capture-markup": "キャプチャ編集ツールで装飾",
+  "studioHome.android": "AndroidデバイスからUSBケーブルで写真とファイルを取り込む",
+  "studioHome.flatView": "フラット表示・サブフォルダ内のすべてのファイルを1つのリストに",
+  "studioHome.organize": "ダウンロードフォルダの整理、フォルダの移動ルールと空き領域の確保",
+  "studioHome.hash": "ファイルハッシュ（SHA-256など）の計算とチェックサムの比較",
+  "studioHome.getInfo": "「情報を見る」で共有とアクセス権、コメント、カスタムアイコンを編集",
+  "studioHome.vnc": "画面共有（VNC）の接続とアドレス帳",
+  "studioHome.iconFont": "アイコンスタイルとアプリのフォント",
+  "studioHome.commandLine": "コマンドラインとファイルウインドウ内の内蔵ターミナル"
 }

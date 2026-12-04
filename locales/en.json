@@ -1920,5 +1920,13 @@
   "proTool.workspace.icon-spacing": "Icon Spacing",
   "proTool.workspace.app-font": "App Font",
   "proTool.workspace.terminal-colors": "Built-in Terminal Colors",
-  "proTool.image-edit.capture-markup": "Mark up with capture tools"
+  "proTool.image-edit.capture-markup": "Mark up with capture tools",
+  "studioHome.android": "Import photos and files from Android devices via a USB cable",
+  "studioHome.flatView": "Flat View · every file in the subfolders in one list",
+  "studioHome.organize": "Downloads cleanup, folder move rules, and Free Up Space",
+  "studioHome.hash": "File hashes (SHA-256 and more) and checksum comparison",
+  "studioHome.getInfo": "Edit sharing and permissions, comments, and custom icons in Get Info",
+  "studioHome.vnc": "Screen Sharing (VNC) with an address book",
+  "studioHome.iconFont": "Icon styles and app font",
+  "studioHome.commandLine": "Command line and a built-in terminal inside the file window"
 }

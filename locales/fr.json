@@ -1920,5 +1920,13 @@
   "proTool.workspace.icon-spacing": "Espacement des icônes",
   "proTool.workspace.app-font": "Police de l’app",
   "proTool.workspace.terminal-colors": "Couleurs du terminal intégré",
-  "proTool.image-edit.capture-markup": "Annoter avec les outils de capture"
+  "proTool.image-edit.capture-markup": "Annoter avec les outils de capture",
+  "studioHome.android": "Importer par câble USB des photos et des fichiers depuis un appareil Android",
+  "studioHome.flatView": "Vue à plat · tous les fichiers des sous-dossiers dans une seule liste",
+  "studioHome.organize": "Rangement des Téléchargements, règles de déplacement par dossier et libération d’espace",
+  "studioHome.hash": "Calcul d’empreintes (SHA-256, etc.) et comparaison de sommes de contrôle",
+  "studioHome.getInfo": "Modifier le partage et les permissions, les commentaires et les icônes personnalisées dans Lire les informations",
+  "studioHome.vnc": "Partage d’écran (VNC) avec carnet d’adresses",
+  "studioHome.iconFont": "Styles d’icônes et police de l’app",
+  "studioHome.commandLine": "Ligne de commande et terminal intégré à la fenêtre de fichiers"
 }
