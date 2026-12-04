@@ -1920,5 +1920,13 @@
   "proTool.workspace.icon-spacing": "图标间距",
   "proTool.workspace.app-font": "应用字体",
   "proTool.workspace.terminal-colors": "内置终端配色",
-  "proTool.image-edit.capture-markup": "用截图编辑工具标注"
+  "proTool.image-edit.capture-markup": "用截图编辑工具标注",
+  "studioHome.android": "通过 USB 连接线从 Android 设备导入照片和文件",
+  "studioHome.flatView": "平铺视图 · 在一个列表中显示子文件夹中的所有文件",
+  "studioHome.organize": "整理下载文件夹、文件夹移动规则与释放空间",
+  "studioHome.hash": "计算文件哈希（SHA-256 等）并比较校验和",
+  "studioHome.getInfo": "在“显示简介”中编辑共享与权限、注释和自定图标",
+  "studioHome.vnc": "屏幕共享（VNC）连接与地址簿",
+  "studioHome.iconFont": "图标样式与应用字体",
+  "studioHome.commandLine": "命令行与文件窗口内的内置终端"
 }

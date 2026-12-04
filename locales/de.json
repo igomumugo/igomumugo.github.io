@@ -1920,5 +1920,13 @@
   "proTool.workspace.icon-spacing": "Symbolabstand",
   "proTool.workspace.app-font": "App-Schrift",
   "proTool.workspace.terminal-colors": "Farben des integrierten Terminals",
-  "proTool.image-edit.capture-markup": "Mit Aufnahmewerkzeugen markieren"
+  "proTool.image-edit.capture-markup": "Mit Aufnahmewerkzeugen markieren",
+  "studioHome.android": "Fotos und Dateien von Android-Geräten per USB-Kabel importieren",
+  "studioHome.flatView": "Flache Ansicht · alle Dateien der Unterordner in einer Liste",
+  "studioHome.organize": "Downloads-Ordner aufräumen, Verschiebe-Regeln für Ordner und Speicher freigeben",
+  "studioHome.hash": "Datei-Hashes (SHA-256 u. a.) berechnen und Prüfsummen vergleichen",
+  "studioHome.getInfo": "Freigabe und Zugriffsrechte, Kommentare und eigene Symbole im Fenster „Informationen“ bearbeiten",
+  "studioHome.vnc": "Bildschirmfreigabe (VNC) mit Adressbuch",
+  "studioHome.iconFont": "Symbolstile und App-Schrift",
+  "studioHome.commandLine": "Befehlszeile und integriertes Terminal im Dateifenster"
 }

@@ -1920,5 +1920,13 @@
   "proTool.workspace.icon-spacing": "아이콘 간격",
   "proTool.workspace.app-font": "앱 글꼴",
   "proTool.workspace.terminal-colors": "내장 터미널 색상",
-  "proTool.image-edit.capture-markup": "캡처 편집 도구로 꾸미기"
+  "proTool.image-edit.capture-markup": "캡처 편집 도구로 꾸미기",
+  "studioHome.android": "Android 기기 USB 케이블 연결로 사진·파일 가져오기",
+  "studioHome.flatView": "평면 보기 · 하위 폴더의 모든 파일을 한 목록으로",
+  "studioHome.organize": "다운로드 폴더 정리, 폴더 이동 규칙과 공간 확보",
+  "studioHome.hash": "파일 해시(SHA-256 등) 계산과 체크섬 비교",
+  "studioHome.getInfo": "정보 가져오기에서 공유·사용 권한, 설명, 사용자 아이콘 편집",
+  "studioHome.vnc": "화면 공유(VNC) 연결과 주소록",
+  "studioHome.iconFont": "아이콘 스타일과 앱 글꼴",
+  "studioHome.commandLine": "명령줄과 파일 창 안의 내장 터미널"
 }

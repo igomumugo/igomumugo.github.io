@@ -1920,5 +1920,13 @@
   "proTool.workspace.icon-spacing": "圖示間距",
   "proTool.workspace.app-font": "App 字體",
   "proTool.workspace.terminal-colors": "內建終端機配色",
-  "proTool.image-edit.capture-markup": "用截圖編輯工具標註"
+  "proTool.image-edit.capture-markup": "用截圖編輯工具標註",
+  "studioHome.android": "透過 USB 傳輸線從 Android 裝置匯入照片與檔案",
+  "studioHome.flatView": "平鋪檢視 · 在一個列表中顯示子檔案夾中的所有檔案",
+  "studioHome.organize": "整理下載檔案夾、檔案夾搬移規則與釋放空間",
+  "studioHome.hash": "計算檔案雜湊值（SHA-256 等）並比對總和檢查碼",
+  "studioHome.getInfo": "在「取得資訊」中編輯共享與權限、註解和自訂圖像",
+  "studioHome.vnc": "螢幕共享（VNC）連線與通訊錄",
+  "studioHome.iconFont": "圖示樣式與 App 字體",
+  "studioHome.commandLine": "命令列與檔案視窗內的內建終端機"
 }
