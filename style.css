@@ -271,3 +271,38 @@ html { scroll-padding-top:84px; }
   html { scroll-padding-top:12px; }
 }
 .feature-card .feature-subtitle { margin:22px 0 10px; padding-top:18px; border-top:1px solid var(--line); font-size:17px; line-height:1.35; }
+
+/* Pro launch pricing. No checkout is mounted on either page. */
+.fd-pricing { background:#eaf3fe; color:#102039; padding:clamp(36px,6vw,86px) 0; scroll-margin-top:80px; }
+.fd-pricing-inner { width:min(1220px,calc(100% - 80px)); margin:0 auto; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.4fr); gap:clamp(32px,6vw,88px); align-items:start; }
+.fd-pricing :is(h1,h2) { max-width:18ch; color:#102039; font-size:clamp(32px,3.2vw,50px); line-height:1.1; letter-spacing:-.04em; margin:12px 0 18px; text-wrap:balance; overflow-wrap:anywhere; }
+.fd-pricing p { margin:0; line-height:1.6; font-size:16px; color:#40536a; }
+.fd-pricing .fd-tag { font-size:14px; font-weight:700; color:#094dcc; }
+.fd-price-links { display:flex; flex-wrap:wrap; gap:6px 22px; margin-top:18px; }
+.fd-price-links a,.fd-price-link { color:#084db6; font-weight:650; font-size:15px; text-decoration:underline; text-underline-offset:4px; }
+.fd-price-jump { margin-top:8px; }
+.fd-offers table { width:100%; border-collapse:collapse; border-spacing:0; table-layout:fixed; color:#102039; font-size:clamp(17px,1.7vw,24px); font-variant-numeric:tabular-nums; background:transparent; }
+.fd-offers th,.fd-offers td { text-align:right; padding:16px 0 16px 6px; color:#102039; font-weight:650; border:0; border-bottom:1px solid #b9cde2; }
+.fd-offers thead th { vertical-align:bottom; font-size:14px; font-weight:600; padding-top:0; color:#415571; overflow-wrap:anywhere; }
+.fd-offers th:first-child { text-align:left; width:42%; padding-left:0; }
+.fd-offers tbody th { font-size:18px; overflow-wrap:anywhere; line-height:1.3; }
+.fd-offers td { white-space:nowrap; letter-spacing:-.03em; }
+.fd-offers small { display:block; font-size:14px; font-weight:400; color:#435974; line-height:1.45; margin-top:4px; }
+.fd-pricing .fd-trial { margin-top:20px; font-size:15px; }
+.fd-trial strong { color:#123461; }
+.fd-pricing .fd-closed { margin-top:6px; font-size:14px; }
+.fd-price-page main { width:100%; max-width:none; margin:0; padding:0; }
+.fd-price-page .fd-provider { width:min(1220px,calc(100% - 80px)); margin:26px auto; font-size:15px; overflow-wrap:anywhere; }
+@media(max-width:860px) {
+  .fd-pricing-inner { grid-template-columns:minmax(0,1fr); gap:28px; }
+  .fd-pricing :is(h1,h2) { max-width:none; }
+  .fd-pricing-inner,.fd-price-page .fd-provider { width:calc(100% - 40px); }
+}
+@media(max-width:510px) {
+  .fd-offers th:first-child { width:38%; }
+  .fd-offers table { font-size:clamp(14px,4.1vw,18px); }
+  .fd-offers tbody th { font-size:15px; }
+  .fd-offers thead th,.fd-offers small { font-size:12px; }
+  .fd-offers td { padding-left:2px; }
+  .fd-pricing :is(h1,h2) { font-size:30px; }
+}
