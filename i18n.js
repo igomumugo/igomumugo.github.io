@@ -1,15 +1,26 @@
 (() => {
   'use strict';
-  // Preserve bookmarks from when the installers were on the homepage.
+  // Keep existing links to content that has moved off the homepage.
   if (document.querySelector('.studio-hero')) {
-    function followDownloadBookmark() {
-      if (!/^#(download|pro-download|standard-download|release-notes|release-heading|download-heading|download-signing)$/.test(location.hash)) return false;
-      const fragment = location.hash === '#pro-download' ? location.hash : '';
-      location.replace('download.html' + location.search + fragment);
+    function followBookmark() {
+      const hash = location.hash;
+      if (!hash || document.getElementById(hash.slice(1))) return false;
+      if (/^#(download|pro-download|standard-download|release-notes|release-heading|download-heading|download-signing|pro-intel|pro-intel-title)$/.test(hash)) {
+        const fragment = hash === '#pro-download' || hash.startsWith('#pro-intel') ? hash : '';
+        location.replace('download.html' + location.search + fragment);
+      } else if (!document.getElementById('studio-gallery')) {
+        return false;
+      } else if (/^#(pricing|pricing-heading|purchase|fd-.*)$/.test(hash)) {
+        location.replace('pricing.html' + location.search + hash);
+      } else if (/^#(resources|new-features|earlier-new-features|new-heading|history-standard-.*|standard-release-.*|standard-changes|version-history|home-.*|pro|pro-.*|cloud|studio-panel-.*|index-pro-.*|videos|video-.*|intro-video)$/.test(hash)) {
+        location.replace('resources.html' + location.search + hash);
+      } else {
+        return false;
+      }
       return true;
     }
-    if (followDownloadBookmark()) return;
-    window.addEventListener('hashchange', followDownloadBookmark);
+    if (followBookmark()) return;
+    window.addEventListener('hashchange', followBookmark);
   }
   const supported = ['ko', 'en', 'ja', 'de', 'fr', 'es', 'zh-Hans', 'zh-Hant'];
   const storageKey = 'filedesk.site.language';
@@ -148,7 +159,7 @@
     }
     target.scrollIntoView({ behavior: 'instant', block: 'start' });
   }
-  if (document.querySelector('.manual-topic, .studio-history, .tour-group, #copyright')) {
+  if (document.querySelector('.manual-topic, .studio-history, .tour-group, .download-help, #copyright')) {
     window.addEventListener('hashchange', revealFragment);
     document.addEventListener('filedesk:language', revealFragment, { once: true });
     document.addEventListener('click', event => {

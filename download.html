@@ -6,8 +6,8 @@
   <title data-i18n="index.008">FileDesk 다운로드</title>
   <link rel="icon" href="assets/filedesk-glass-icon.png?v=b1813a0c2670">
   <link rel="stylesheet" href="style.css?v=65fb423a90db">
-  <link rel="stylesheet" href="homepage.css?v=50bfbf2882bb">
-  <script src="i18n.js?v=68a54bf18e76" defer></script>
+  <link rel="stylesheet" href="homepage.css?v=2619f08782da">
+  <script src="i18n.js?v=f9c2c8cc2b9a" defer></script>
   <script src="homepage.js?v=814c5b9af5b6" defer></script>
 </head>
 <body class="workshop-home download-page">
@@ -78,12 +78,20 @@
         <section>
           <h3 data-i18n="download.setup">Mac에 설치하기</h3>
           <p><span data-i18n="download.step2">이미 사용 중이라면 먼저 FileDesk를 종료하세요.</span> <span data-i18n="download.step1">내려받은 DMG를 열고 앱을 ‘응용 프로그램’ 폴더로 드래그하세요.</span></p>
-          <p><span data-i18n="download.universal">각 에디션은 Apple Silicon과 Intel Mac에서 같은 설치 파일을 사용합니다.</span> <span data-i18n="download.notice">Intel Mac에서는 실제 기기 테스트가 더 필요합니다.</span> <a href="./#pro-intel" data-i18n="download.intelLink">Intel Mac의 Pro 기능 제한 보기</a></p>
+          <p><span data-i18n="download.universal">각 에디션은 Apple Silicon과 Intel Mac에서 같은 설치 파일을 사용합니다.</span> <span data-i18n="download.notice">Intel Mac에서는 실제 기기 테스트가 더 필요합니다.</span> <a href="#pro-intel" data-i18n="download.intelLink">Intel Mac의 Pro 기능 제한 보기</a></p>
         </section>
         <section>
           <h3 data-i18n="download.license">사용권과 Pro 인증</h3>
           <p><span data-i18n="download.permissions">일반판을 기관·회사에서 사용하거나 업무·상업적 목적으로 사용하려면 별도의 유료 이용 허락이 필요합니다.</span> <a href="terms.html" data-i18n="download.terms">이용약관 보기</a></p>
           <p><span data-i18n="download.activation">Pro는 7일 무료 체험 후 구매가 필요합니다. 이미 구매했다면 Pro 설정에서 구매 이메일과 인증키를 입력하세요.</span> <a href="pricing.html" data-i18n="price.link">Pro 가격 보기</a></p>
+        </section>
+        <section class="pro-intel" id="pro-intel" aria-labelledby="pro-intel-title">
+          <h3 id="pro-intel-title" data-i18n="proIntel.title">Intel Mac에서의 Pro 기능</h3>
+          <ul>
+            <li data-i18n="proIntel.assistant">AI 어시스턴트는 Apple Intelligence가 필요해서 Intel Mac에서 사용할 수 없습니다.</li>
+            <li data-i18n="proIntel.photoNotes">사진 메모는 OCR로 글자를 읽고 원문에서 주요 줄을 골라 요약합니다. Apple Intelligence 요약은 Apple Silicon에서 지원됩니다.</li>
+            <li data-i18n="proIntel.captions">음성·영상 자동 자막에는 macOS 26 이상과 해당 Mac에서 지원되는 음성 인식 모델이 필요합니다.</li>
+          </ul>
         </section>
       </div>
     </details>

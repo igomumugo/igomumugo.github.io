@@ -43,7 +43,7 @@
 .workshop-home .button:hover { background: #073c9b; }
 .studio-hero-art { display: block; width: 124%; margin-left: -12%; height: auto; mask-image: linear-gradient(transparent,#000 7%,#000 90%,transparent),linear-gradient(to right,transparent,#000 14%,#000 90%,transparent); mask-composite: intersect; }
 .studio-showcase, .studio-library, .studio-comparison { padding-block: clamp(46px,6vw,86px); }
-.studio-showcase h2, .studio-library>h2, .studio-comparison h2 { font-size: clamp(33px,3.8vw,56px); margin: 0; }
+.studio-showcase h2, .studio-library>h1, .studio-comparison h2 { font-size: clamp(33px,3.8vw,56px); margin: 0; }
 .studio-showcase { padding-block: clamp(32px,3.6vw,52px); }
 .studio-showcase-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 20px; margin-bottom: 18px; }
 .studio-appearance { display: flex; gap: 2px; min-width: 0; margin: 0; padding: 3px; border: 1px solid var(--line); border-radius: 100px; background: #f4f8fc; }
@@ -76,10 +76,6 @@
 .studio-comparison h2 { color: #fff; font-size: clamp(30px,3vw,40px); text-wrap: balance; }
 .compare-layout { max-width: 1000px; }
 .compare-intro p { color: #d3e2f1; margin: 12px 0 24px; text-wrap: pretty; }
-.pro-intel { margin-top: 24px; padding: 14px 16px; border: 1px solid #45596c; border-radius: 10px; }
-.pro-intel h3 { margin: 0 0 8px; color: #f6faff; font-size: 16px; }
-.pro-intel ul { margin: 0; padding-inline-start: 20px; color: #d3e2f1; font-size: 14px; line-height: 1.55; }
-.pro-intel li + li { margin-top: 6px; }
 .edition-table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 15px; line-height: 1.43; }
 .edition-table th, .edition-table td { padding: 11px 7px; text-align: center; border-bottom: 1px solid #45596c; }
 .edition-table th:first-child { width: 66%; text-align: start; }
@@ -91,7 +87,7 @@
 .edition-table tbody a:hover { text-decoration-color: white; }
 .edition-table .included { color: #9ddcff; font-size: 19px; font-weight: 700; }
 .edition-table .absent { color: #a5b8cb; }
-.studio-library>h2 { margin-bottom: 24px; }
+.studio-library>h1 { margin-bottom: 24px; }
 .studio-tour-links { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 12px 0 26px; }
 .studio-library>.studio-history { border-top: 1px solid var(--line); }
 .studio-history:last-child { border-bottom: 1px solid var(--line); }
@@ -114,7 +110,7 @@
 .studio-history .pro-section a:not(.button) { color: var(--blue); }
 .studio-history .pro-section p { color: var(--muted); }
 .download-page { display: flex; flex-direction: column; min-height: 100vh; min-height: 100svh; }
-.download-page .home-mast { background: var(--paper); }
+.resources-page .home-mast, .download-page .home-mast { background: var(--paper); }
 .download-page main { flex: 1; }
 .download-page footer { border-top: 0; }
 .studio-download {
@@ -167,6 +163,9 @@
 .download-info { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; padding: 4px 4px 24px; color: var(--muted); font-size: 15px; line-height: 1.65; }
 .download-info h3 { font-size: 16px; color: var(--ink); margin-bottom: 6px; line-height: inherit; letter-spacing: inherit; }
 .download-info p + p { margin-top: 7px; }
+.download-info .pro-intel { grid-column: 1 / -1; scroll-margin-top: 20px; }
+.pro-intel ul { margin: 0; padding-inline-start: 20px; }
+.pro-intel li + li { margin-top: 6px; }
 /* Keep the two download buttons aligned even when a translation wraps. */
 @supports (grid-template-rows: subgrid) {
   @media (min-width: 761px) {
