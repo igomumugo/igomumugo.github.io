@@ -156,7 +156,20 @@
   async function start() {
     if(ready){renderList();renderDetail();adminUI();return;}ready=true;
     try{admin=(await api('session')).admin;}catch{/* List displays service error with email fallback. */}
-    adminUI();await loadList();const id=new URL(location.href).searchParams.get('post');if(id)await openPost(id);
+    adminUI();
+    const url=new URL(location.href);
+    const id=url.searchParams.get('post');
+    if (!id && url.searchParams.get('inquiry')==='pro') {
+      $('new-category').value='question';
+      $('new-edition').value='pro';
+      $('private').checked=true;
+      syncCategory();
+      url.searchParams.delete('inquiry');
+      history.replaceState(null,'',url);
+      showDialog('create-dialog');
+    }
+    await loadList();
+    if(id)await openPost(id);
   }
   document.addEventListener('filedesk:language',start);if(document.documentElement.dataset.languageReady)start();
 })();
