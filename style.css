@@ -280,7 +280,7 @@ html { scroll-padding-top:84px; }
 .fd-pricing .fd-tag { font-size:14px; font-weight:700; color:#094dcc; }
 .fd-price-links { display:flex; flex-wrap:wrap; gap:6px 22px; margin-top:18px; }
 .fd-price-links a,.fd-price-link { color:#084db6; font-weight:650; font-size:15px; text-decoration:underline; text-underline-offset:4px; }
-.fd-price-jump { margin-top:8px; }
+.related-guide { display:flex; flex-wrap:wrap; gap:6px 18px; margin-top:16px; font-size:15px; font-weight:600; }
 .fd-offers table { width:100%; border-collapse:collapse; border-spacing:0; table-layout:fixed; color:#102039; font-size:clamp(17px,1.7vw,24px); font-variant-numeric:tabular-nums; background:transparent; }
 .fd-offers th,.fd-offers td { text-align:right; padding:16px 0 16px 6px; color:#102039; font-weight:650; border:0; border-bottom:1px solid #b9cde2; }
 .fd-offers thead th { vertical-align:bottom; font-size:14px; font-weight:600; padding-top:0; color:#415571; overflow-wrap:anywhere; }

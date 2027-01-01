@@ -165,6 +165,7 @@ header nav a[aria-current="page"] { color: var(--ink); font-weight: 650; }
 .pro-overview .video-current > a { color:var(--blue); }
 .pro-overview .feature-conditions summary { color:var(--ink); }
 .pro-overview .topic-cards .studio-shot { margin-top:14px; }
+.pro-content:lang(ko) p { word-break:keep-all; overflow-wrap:anywhere; }
 .pro-overview .feature-card h3, .pro-overview .video-current h2 { font-size:20px; margin:0 0 8px; }
 @media (max-width:740px) {
   .pro-layout { width:calc(100% - 32px); grid-template-columns:minmax(0,1fr); gap:20px; padding-top:16px; }

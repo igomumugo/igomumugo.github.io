@@ -37,6 +37,31 @@
     appearance.hidden = false;
   }
 
+  const search = page.querySelector('.compare-search');
+  if (search) {
+    const input = search.querySelector('input');
+    const status = search.querySelector('[role="status"]');
+    const table = document.getElementById('feature-table');
+    function filterFeatures() {
+      const normalize = text => text.normalize('NFKC').toLocaleLowerCase(document.documentElement.lang);
+      const terms = normalize(input.value.trim()).split(/\s+/).filter(Boolean);
+      let count = 0;
+      for (const row of table.tBodies[0].rows) {
+        const label = normalize(row.cells[0].textContent + ' ' + (row.dataset.formats || '')).replace(/\s+/g, '');
+        row.hidden = !terms.every(term => label.includes(term));
+        if (!row.hidden) count++;
+      }
+      const t = window.FileDeskI18n?.t;
+      status.textContent = terms.length && t ? t(count ? 'manual.matches' : 'manual.noMatches', { count }) : '';
+      if (document.activeElement === input && table.getBoundingClientRect().top < 0) {
+        search.closest('section').scrollIntoView({ block: 'start' });
+      }
+    }
+    input.addEventListener('input', filterFeatures);
+    document.addEventListener('filedesk:language', filterFeatures);
+    search.hidden = false;
+  }
+
   const lightbox = document.getElementById('studio-lightbox');
   const lightboxImage = lightbox.querySelector('img');
   let enlarged;
