@@ -153,19 +153,9 @@
 .studio-download .pro-download { margin-top: 28px; padding-top: 26px; border-top: 1px solid #b9cde2; }
 .studio-download .pro-download h3 { margin: 0 0 8px; font-size: 26px; }
 .studio-download .pro-download p { margin: 6px 0; }
-.studio-download .pro-download .button { margin: 0; }
-.studio-download .download-grid { display: block; margin: 0; }
-.studio-download .download-card { padding: 0; background: transparent; border: 0; }
-.studio-download .download-card .button { margin: 0; }
+.studio-download .button { margin: 0; max-width: 100%; text-align: center; }
 .studio-download .download-signing { margin: 8px 0 0; font-size: .8125rem; }
-.studio-download .download-card :is(h3,.download-chip,p) { display: none; }
 .studio-download .release-version { margin: 14px 0; font-weight: 680; }
-.download-select { border: 1px solid #9fb6cc; display: inline-flex; gap: 3px; padding: 3px; margin: 0 0 12px; border-radius: 9px; }
-.download-select label { cursor: pointer; padding: 7px 12px; font-size: 15px; font-weight: 640; border-radius: 6px; }
-.download-select label:has(:checked) { background: white; box-shadow: 0 1px 4px #142f4d30; }
-.download-select label:focus-within { outline: 2px solid var(--blue); }
-.download-select:has([value="silicon"]:checked)~.download-grid .download-card:nth-child(2),
-.download-select:has([value="intel"]:checked)~.download-grid .download-card:first-child { display: none; }
 .download-help { margin-top: 24px; }
 .download-help summary { font-weight: 650; }
 .workshop-home .page-end { padding: 24px 0; }
