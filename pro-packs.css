@@ -23,7 +23,8 @@
 .fd-pack-total{font-size:16px;font-weight:650;color:#102039;white-space:nowrap}
 .fd-pack-saving{margin-top:4px;color:#076746;font-weight:600;font-size:14px}
 .fd-packs .fd-pack-prices small{color:#57728e;font-size:13px;font-weight:550}
-.fd-packs .fd-pack-prices a{display:block;margin-top:6px}
+.fd-packs .fd-pack-prices a{display:block;margin-top:14px;padding:11px 10px;border-radius:10px;background:#115bd6;color:white;text-decoration:none;text-align:center;font-weight:650;line-height:1.45}
+.fd-packs .fd-pack-prices a:hover{background:#0948b1}
 .fd-pricing .fd-packs .fd-pack-note{margin:14px 0 0;font-size:13px;line-height:1.5;color:#4a607b}
 @media(max-width:560px){
   .fd-packs{padding:15px}

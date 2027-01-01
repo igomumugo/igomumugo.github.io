@@ -4,6 +4,7 @@
   const krw = { annual: [19900,36900,49900,62900,74900], perpetual: [49000,90000,125000,156000,185000] };
   const usd = { annual: [1499,2799,3799,4799,5699], perpetual: [4000,7400,10200,12800,15100] };
   const controls = [...group.querySelectorAll('button[data-count]')];
+  const notices = document.querySelectorAll('.fd-pricing .fd-tag, .fd-pricing .fd-closed');
   let selected = 1;
   let enabled = [];
   // Also support opening the Korean preview directly, without a locale fetch.
@@ -16,6 +17,10 @@
     const korean = /^ko(?:-|$)/i.test(language);
     const prices = korean ? krw : usd;
     const currency = korean ? 'KRW' : 'USD';
+    // Don't offer the fallback KRW checkout while a different locale is loading.
+    const ready = document.documentElement.dataset.languageReady === language;
+    const available = ready && enabled.some(key => key.startsWith(currency + '-'));
+    for (const notice of notices) notice.hidden = available;
     const dollars = korean ? null : new Intl.NumberFormat(language, {minimumFractionDigits:2, maximumFractionDigits:2});
     function money(n) {
       if (korean) return n.toLocaleString('ko-KR') + '원';
@@ -45,7 +50,7 @@
       card.querySelector('.fd-pack-saving').textContent = saving
         ? label('price.packSaving', {amount:money(saving)}, '총 ' + money(saving) + ' 절약') : '';
       const action = card.querySelector('a');
-      const open = enabled.includes(currency+'-'+plan+'-'+selected);
+      const open = ready && enabled.includes(currency+'-'+plan+'-'+selected);
       action.hidden = !open;
       card.querySelector('small').hidden = open;
       if (open) action.href = '/checkout?' + new URLSearchParams({plan, seats:String(selected),lang:language});
@@ -60,7 +65,7 @@
   update();
   if (location.origin === 'https://filedesk.win') {
     fetch('/checkout/options',{cache:'no-store'}).then(r => r.ok ? r.json() : []).then(list => {
-      enabled = Array.isArray(list) ? list : [];
+      enabled = Array.isArray(list) ? list.filter(key => /^(KRW|USD)-(annual|perpetual)-[1-5]$/.test(key)) : [];
       update();
     }).catch(()=>{});
   }
