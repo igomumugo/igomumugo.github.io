@@ -25,6 +25,26 @@
   });
 
   page.classList.add('interactive');
+  const comparison = page.querySelector('#feature-table');
+  if (comparison) {
+    const toggle = page.querySelector('.compare-toggle');
+    const extraRows = Array.from(comparison.tBodies[0].rows).slice(10);
+    function showAll(expanded) {
+      extraRows.forEach(row => { row.hidden = !expanded; });
+      toggle.setAttribute('aria-expanded', String(expanded));
+    }
+    if (extraRows.length) {
+      showAll(false);
+      toggle.hidden = false;
+      toggle.addEventListener('click', event => {
+        const expand = toggle.getAttribute('aria-expanded') === 'false';
+        showAll(expand);
+        if (expand && event.detail === 0) extraRows[0].querySelector('a')?.focus();
+        if (!expand) toggle.scrollIntoView({ block: 'nearest' });
+      });
+    }
+  }
+
   if (page.classList.contains('download-page')) {
     function formatDownloadSizes() {
       const locale = document.documentElement.lang;
