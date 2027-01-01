@@ -1,5 +1,16 @@
 (() => {
   'use strict';
+  // Preserve bookmarks from when the installers were on the homepage.
+  if (document.querySelector('.studio-hero')) {
+    function followDownloadBookmark() {
+      if (!/^#(download|pro-download|standard-download|release-notes|release-heading|download-heading|download-signing)$/.test(location.hash)) return false;
+      const fragment = location.hash === '#pro-download' ? location.hash : '';
+      location.replace('download.html' + location.search + fragment);
+      return true;
+    }
+    if (followDownloadBookmark()) return;
+    window.addEventListener('hashchange', followDownloadBookmark);
+  }
   const supported = ['ko', 'en', 'ja', 'de', 'fr', 'es', 'zh-Hans', 'zh-Hant'];
   const storageKey = 'filedesk.site.language';
   const version = new URL(document.currentScript.src).searchParams.get('v') || '1';
@@ -137,7 +148,7 @@
     }
     target.scrollIntoView({ behavior: 'instant', block: 'start' });
   }
-  if (document.querySelector('.manual-topic, .studio-history, .tour-group')) {
+  if (document.querySelector('.manual-topic, .studio-history, .tour-group, #copyright')) {
     window.addEventListener('hashchange', revealFragment);
     document.addEventListener('filedesk:language', revealFragment, { once: true });
     document.addEventListener('click', event => {
@@ -145,19 +156,6 @@
       if (link && link.hash && link.hash === location.hash && !event.defaultPrevented &&
           !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) revealFragment();
     });
-  }
-  // The homepage fragment also tracks back and forward navigation.
-  const downloadLink = document.querySelector('header nav a[href="#download"]');
-  if (downloadLink) {
-    const updateDownloadLink = () => {
-      if (location.hash === downloadLink.hash) {
-        downloadLink.setAttribute('aria-current', 'location');
-      } else {
-        downloadLink.removeAttribute('aria-current');
-      }
-    };
-    window.addEventListener('hashchange', updateDownloadLink);
-    updateDownloadLink();
   }
   select.addEventListener('change', () => setLanguage(select.value, true));
   // English is the default; only a ?lang= link or the visitor's own saved choice changes it.

@@ -3,16 +3,6 @@
   const page = document.querySelector('.workshop-home');
   const menu = page.querySelector('.site-menu-button');
   const navigation = document.getElementById('home-navigation');
-  function formatDownloadSizes() {
-    const locale = document.documentElement.lang;
-    const megabytes = new Intl.NumberFormat(locale, { maximumFractionDigits: 1 });
-    page.querySelectorAll('[data-download-bytes]').forEach(label => {
-      const size = megabytes.format(Number(label.dataset.downloadBytes) / 1e6);
-      label.textContent = size + (locale === 'fr' ? ' Mo' : ' MB');
-    });
-  }
-  document.addEventListener('filedesk:language', formatDownloadSizes);
-  formatDownloadSizes();
 
   function closeMenu() {
     menu.setAttribute('aria-expanded', 'false');
@@ -33,6 +23,21 @@
       menu.focus();
     }
   });
+
+  page.classList.add('interactive');
+  if (page.classList.contains('download-page')) {
+    function formatDownloadSizes() {
+      const locale = document.documentElement.lang;
+      const megabytes = new Intl.NumberFormat(locale, { maximumFractionDigits: 1 });
+      page.querySelectorAll('[data-download-bytes]').forEach(label => {
+        const size = megabytes.format(Number(label.dataset.downloadBytes) / 1e6);
+        label.textContent = size + (locale === 'fr' ? ' Mo' : ' MB');
+      });
+    }
+    document.addEventListener('filedesk:language', formatDownloadSizes);
+    formatDownloadSizes();
+    return;
+  }
 
   const appearance = document.querySelector('.studio-appearance');
   if (appearance) {
@@ -98,5 +103,4 @@
   });
   lightbox.addEventListener('close', () => { enlarged = null; });
   document.addEventListener('filedesk:language', updateLightbox);
-  page.classList.add('interactive');
 })();
