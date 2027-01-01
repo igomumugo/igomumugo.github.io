@@ -12,6 +12,29 @@
   let locale = 'ko';
   let catalogue = {};
   let request = 0;
+  function renderPoints(list, value, sentences) {
+    const lines = sentences
+      ? Array.from(sentences.segment(value), part => part.segment.trim())
+      : value.split(/(?<=[.!?])\s+|(?<=[。！？])\s*/u);
+    const items = lines.filter(Boolean).map(line => {
+      const item = document.createElement('li');
+      item.textContent = line;
+      return item;
+    });
+    if (items.length > 5) {
+      const more = document.createElement('li');
+      more.className = 'feature-more';
+      const details = document.createElement('details');
+      const summary = document.createElement('summary');
+      summary.textContent = catalogue['tour.more'];
+      const rest = document.createElement('ul');
+      rest.append(...items.splice(3));
+      details.append(summary, rest);
+      more.append(details);
+      items.push(more);
+    }
+    list.replaceChildren(...items);
+  }
   function normalize(value) {
     if (typeof value !== 'string') return null;
     const tag = value.toLowerCase().replaceAll('_', '-');
@@ -52,9 +75,13 @@
       locale = next;
       catalogue = cache.get(next);
       document.documentElement.lang = locale;
+      const sentences = typeof Intl.Segmenter === 'function'
+        ? new Intl.Segmenter(locale, {granularity:'sentence'}) : null;
       document.querySelectorAll('[data-i18n]').forEach(element => {
         const value = catalogue[element.dataset.i18n];
-        if (typeof value === 'string') element.innerHTML = value;
+        if (typeof value !== 'string') return;
+        if (element.classList.contains('feature-points')) renderPoints(element, value, sentences);
+        else element.innerHTML = value;
       });
       ['alt', 'aria-label', 'content'].forEach(attribute => {
         document.querySelectorAll(`[data-i18n-${attribute}]`).forEach(element => {
@@ -110,7 +137,7 @@
     }
     target.scrollIntoView({ behavior: 'instant', block: 'start' });
   }
-  if (document.querySelector('.manual-topic, .studio-history, .standard-tour')) {
+  if (document.querySelector('.manual-topic, .studio-history, .tour-group')) {
     window.addEventListener('hashchange', revealFragment);
     document.addEventListener('filedesk:language', revealFragment, { once: true });
     document.addEventListener('click', event => {
