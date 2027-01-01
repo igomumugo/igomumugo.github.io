@@ -35,11 +35,7 @@
   .fd-pack-breakdown{padding:0;border:0;margin-top:6px}
 }
 
-.fd-packs .fd-refund-rule{border-top:1px solid #c7d6e8;margin-top:16px;padding-top:14px;font-size:15px;line-height:1.5}
-.fd-pricing .fd-packs .fd-refund-rule p{margin:6px 0 0;font-size:14px;line-height:1.55;color:#304865}
-.fd-pricing .fd-packs .fd-refund-rule p+p{color:#17539b;font-variant-numeric:tabular-nums}
 .fd-offers .fd-packs+table th:first-child{width:64%}
 .fd-pack-prices{font-variant-numeric:tabular-nums}
 .fd-pack-prices .fd-pack-total{white-space:nowrap}
-.fd-packs .fd-refund-rule p{overflow-wrap:anywhere}
 @media(max-width:510px){.fd-offers .fd-packs+table th:first-child{width:58%}}

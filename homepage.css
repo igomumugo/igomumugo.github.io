@@ -150,6 +150,10 @@
 .studio-history .pro-section p { color: var(--muted); }
 .studio-download { background: #e5f0fc; }
 .download-layout { display: grid; grid-template-columns: 1.15fr 1fr; align-items: start; gap: 28px 7%; }
+.studio-download .pro-download { margin-top: 28px; padding-top: 26px; border-top: 1px solid #b9cde2; }
+.studio-download .pro-download h3 { margin: 0 0 8px; font-size: 26px; }
+.studio-download .pro-download p { margin: 6px 0; }
+.studio-download .pro-download .button { margin: 0; }
 .studio-download .download-grid { display: block; margin: 0; }
 .studio-download .download-card { padding: 0; background: transparent; border: 0; }
 .studio-download .download-card .button { margin: 0; }

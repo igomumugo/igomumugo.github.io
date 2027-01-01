@@ -106,7 +106,7 @@
     }
     target.scrollIntoView({ behavior: 'instant', block: 'start' });
   }
-  if (document.querySelector('.manual-topic, .studio-history')) {
+  if (document.querySelector('.manual-topic, .studio-history, .std-history-item')) {
     window.addEventListener('hashchange', revealFragment);
     document.addEventListener('filedesk:language', revealFragment, { once: true });
     document.addEventListener('click', event => {
