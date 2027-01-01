@@ -125,31 +125,14 @@ header nav a[aria-current="page"] { color: var(--ink); font-weight: 650; }
   font-size: clamp(20px, 2.4vw, 28px);
 }
 
-.standard-tour .edition-intro { padding-bottom:20px; }
-.standard-tour .edition-label { color:#52677c; font-size:14px; font-weight:650; }
-.chapter-jumps { display:flex; flex-wrap:wrap; gap:8px; justify-content:flex-start; margin:0 0 30px; }
-.chapter-jumps a { padding:8px 14px; border-radius:9px; border:1px solid #ccd3d9; background:white; }
-.chapter-jumps a:hover,.chapter-jumps a:focus-visible { color:var(--ink); background:#e4edf4; }
-.standard-chapter { padding:clamp(26px,4vw,50px) 0; border-top:1px solid #cdd4da; }
-.chapter-heading { margin-bottom:22px; }
-.chapter-heading h2 { margin:0 0 5px; }
-.chapter-heading p { margin:0; color:var(--muted); }
-.chapter-layout { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(20px,4vw,56px); align-items:start; }
-.chapter-photos { display:grid; gap:14px; }
-.chapter-photos .edition-shot,.std-topic .edition-shot { padding:12px; border-radius:12px; }
-.chapter-photos figcaption,.std-topic figcaption { font-size:13px; line-height:1.5; }
-.std-topic { margin:0; border-top:1px solid var(--line); }
-.std-topic:last-child { border-bottom:1px solid var(--line); }
-.std-topic summary { padding:12px 2px; cursor:pointer; font-weight:650; }
-.std-topic p { margin:0 0 15px; color:var(--muted); }
-.std-topic .note,.std-topic figure { margin-bottom:16px; }
+.standard-tour .edition-label { display:block; margin:0 0 10px; color:var(--secondary); font-size:14px; font-weight:650; }
+.standard-tour .edition-intro > p { text-wrap:balance; }
+.standard-tour .edition-shot { padding:12px; border-radius:12px; }
+.standard-tour .edition-shot figcaption { font-size:13px; }
 .standard-tour .edition-links { margin:20px 0; }
-@media (max-width:740px) {
-  .chapter-layout { grid-template-columns:minmax(0,1fr); }
-  .chapter-jumps a { padding:7px 10px; }
-}
+.standard-tour .edition-links .button { margin:0; }
 
-/* FileDesk Pro overview and task walkthroughs */
+/* The Standard and Pro tours share a chapter index and expandable topics. */
 .merged-tour {
   --accent:#1459ad;
   --secondary:#475b71;
@@ -191,13 +174,13 @@ header nav a[aria-current="page"] { color: var(--ink); font-weight: 650; }
 .tour-film .pro-intro-video { max-width:880px; margin:18px 0 0; }
 .tour-film .video-current p { font-size:14px; }
 
-.pro-layout {
+.tour-layout {
   display:grid;
   grid-template-columns:clamp(222px, 22vw, 282px) minmax(0, 1fr);
   align-items:start;
   gap:clamp(26px, 4vw, 60px);
 }
-.pro-side-menu {
+.tour-side-menu {
   position:sticky;
   top:90px;
   display:block;
@@ -206,7 +189,7 @@ header nav a[aria-current="page"] { color: var(--ink); font-weight: 650; }
   scrollbar-width:thin;
   padding:6px 0 10px;
 }
-.pro-side-menu #catalog-heading { font-size:21px; margin:0 0 16px 6px; }
+.edition-main .tour-side-menu h2 { font-size:21px; margin:0 0 16px 6px; }
 .tour-jump { position:relative; border-top:1px solid var(--rule); }
 .tour-jump:last-child { border-bottom:1px solid var(--rule); }
 .jump-link {
@@ -243,13 +226,13 @@ header nav a[aria-current="page"] { color: var(--ink); font-weight: 650; }
 .tour-index[open] > summary::after { transform:translateY(2px) rotate(225deg); }
 .tour-links { padding:0 0 10px 22px; }
 .tour-links a { display:block; padding:7px 10px; line-height:1.4; color:var(--secondary); }
-.pro-side-menu :is(a,summary) { border-radius:8px; outline-offset:-2px; }
-.pro-side-menu :is(a,summary):is(:hover,:focus-visible), .tour-jump:has([open]) > a {
+.tour-side-menu :is(a,summary) { border-radius:8px; outline-offset:-2px; }
+.tour-side-menu :is(a,summary):is(:hover,:focus-visible), .tour-jump:has([open]) > a {
   background:#e4edf9;
   color:var(--accent);
 }
 
-.pro-content { min-width:0; }
+.tour-content { min-width:0; }
 .merged-tour :is(.tour-group,.topic-section,.tour-film,.tour-index) > summary {
   list-style:none;
   cursor:pointer;
@@ -322,9 +305,9 @@ header nav a[aria-current="page"] { color: var(--ink); font-weight: 650; }
 
 @media (max-width:940px) {
   .merged-tour { width:calc(100% - 40px); }
-  .pro-layout { grid-template-columns:minmax(0,1fr); gap:24px; }
-  .pro-side-menu { position:static; max-height:none; overflow:visible; padding:0; }
-  .pro-side-menu #catalog-heading { margin-left:0; }
+  .tour-layout { grid-template-columns:minmax(0,1fr); gap:24px; }
+  .tour-side-menu { position:static; max-height:none; overflow:visible; padding:0; }
+  .edition-main .tour-side-menu h2 { margin-left:0; }
   .jump-link { min-height:44px; padding:8px 4px; }
   .tour-index > summary { top:2px; width:42px; }
   .tour-links { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr)); }
