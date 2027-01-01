@@ -13,10 +13,10 @@
   }
   function update() {
     const language = document.documentElement.lang || 'ko';
-    const korean = language === 'ko';
+    const korean = /^ko(?:-|$)/i.test(language);
     const prices = korean ? krw : usd;
     const currency = korean ? 'KRW' : 'USD';
-    const dollars = new Intl.NumberFormat(language, {minimumFractionDigits:2, maximumFractionDigits:2});
+    const dollars = korean ? null : new Intl.NumberFormat(language, {minimumFractionDigits:2, maximumFractionDigits:2});
     function money(n) {
       if (korean) return n.toLocaleString('ko-KR') + '원';
       const value = dollars.format(n/100);
