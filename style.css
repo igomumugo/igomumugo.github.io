@@ -288,23 +288,13 @@ html { scroll-padding-top:84px; }
 .fd-pricing p { margin:0; line-height:1.6; font-size:16px; color:#40536a; }
 .pro-actions { display:flex; flex-wrap:wrap; align-items:center; gap:8px 18px; }
 .std-summary { margin:10px 0 32px; }
-.std-summary .std-summary-head { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:8px 24px; margin:0 0 16px; }
-.std-summary .std-summary-head h2 { margin:0; font-size:21px; letter-spacing:-.02em; }
-.std-summary-head [dir] { color:#50667c; font-weight:550; font-size:15px; margin-inline-start:6px; white-space:nowrap; }
-.std-summary-head a,.std-history-item .std-permalink { color:#1258ab; font-size:14px; text-underline-offset:3px; }
+.std-summary h2 { margin:0 0 16px; font-size:21px; letter-spacing:-.02em; }
 .std-summary .std-topics { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
 .std-topics a { display:block; text-align:start; white-space:normal; color:#182b43; background:white; border:1px solid #d6dee6; border-radius:13px; padding:17px 20px; line-height:1.55; overflow-wrap:anywhere; }
 .std-topics a:is(:focus-visible,:hover) { color:#0b468e; background:#edf5ff; border-color:#87b1de; }
 .std-topics strong { display:flex; align-items:baseline; justify-content:space-between; gap:10px; font-size:17px; }
 .std-topics strong::after { content:"↓"; color:#2367b4; }
 .std-topics a span { display:block; margin-top:5px; color:#4d6174; font-size:15px; font-weight:450; }
-.std-history-heading { margin:30px 0 18px; }
-.std-history-item { border-top:1px solid #ccd6e0; }
-.std-history-item>summary { font-size:16px; font-weight:650; padding:14px 0; cursor:pointer; }
-.std-history-item>summary:hover { color:#105dbb; }
-.std-history-item>.standard-chapter,.studio-history .std-history-item>.section { padding:4px 0 24px; border:0; }
-.std-history-item .std-permalink { display:inline-block; margin-top:12px; }
-.std-history-item .std-permalink::before { content:"# "; }
 @media (max-width:670px) {
   .std-summary .std-topics { grid-template-columns:minmax(0,1fr); gap:9px; }
   .std-topics a { padding:14px 16px; }

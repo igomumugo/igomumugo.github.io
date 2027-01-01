@@ -98,7 +98,11 @@
   window.FileDeskI18n = { t: translate, get language() { return locale; } };
   // Walkthrough bookmarks can point to a folded topic or to an older anchor inside it.
   function revealFragment() {
-    const target = document.querySelector(':target');
+    let target = document.querySelector(':target');
+    // Older Standard release links now open the task overview.
+    if (!target && /^#(?:standard-release-\d+|standard-changes|version-history)$/.test(location.hash)) {
+      target = document.getElementById('standard-features') || document.getElementById('new-features');
+    }
     if (!target) return;
     document.dispatchEvent(new Event('filedesk:fragment'));
     for (let details = target.closest('details'); details; details = details.parentElement.closest('details')) {
@@ -106,7 +110,7 @@
     }
     target.scrollIntoView({ behavior: 'instant', block: 'start' });
   }
-  if (document.querySelector('.manual-topic, .studio-history, .std-history-item')) {
+  if (document.querySelector('.manual-topic, .studio-history, .standard-tour')) {
     window.addEventListener('hashchange', revealFragment);
     document.addEventListener('filedesk:language', revealFragment, { once: true });
     document.addEventListener('click', event => {
